@@ -2,7 +2,7 @@
 
 A basic chatbot project built with LangGraph to demonstrate creating a stateful conversational agent.
 
-## 🚀 Getting Started
+## 🚀 Docs
 
 Follow these steps to set up the project locally.
 
